@@ -14,19 +14,23 @@
 
 #### `// wins`
 
-🥈 **top 2 / 5K+ devs** in stellar developers program<br>
-💰 **₹70K+ earned** building in the stellar builders program<br>
-🏆 **hackathon winner** at syndicate by maximor<br>
-🚀 **top 20** at GDG mumbai hackathon
+✦ **top 2 / 5K+ devs** in stellar developers program<br>
+✦ **₹70K+ earned** building in the stellar builders program<br>
+✦ **hackathon winner** at syndicate by maximor<br>
+✦ **top 20** at GDG mumbai hackathon
 
 #### `// stack`
 
-| | |
-|---|---|
-| **lang** | TypeScript · Rust · Solidity · Python · Go · Kotlin · Swift |
-| **web** | React · Next.js · React Native · TanStack · Tailwind · shadcn/ui · GSAP |
-| **backend** | Node.js · Express · FastAPI · Postgres · Supabase · Neon · Drizzle · Docker |
-| **chain** | Stellar Soroban · Solana Anchor · MagicBlock · NEAR · Hardhat · Foundry · viem |
-| **ai** | OpenAI · Claude · Gemini · Groq · Vercel AI SDK · voice / TTS |
+<samp>
+▸ <b>lang</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TypeScript / Rust / Solidity / Python / Go / Kotlin / Swift<br>
+▸ <b>web</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;React / Next.js / React Native / TanStack / Tailwind / GSAP<br>
+▸ <b>backend</b> &nbsp;&nbsp;Node.js / Express / FastAPI / Postgres / Supabase / Drizzle / Docker<br>
+▸ <b>chain</b> &nbsp;&nbsp;&nbsp;&nbsp;Soroban / Anchor / MagicBlock / NEAR / Hardhat / Foundry / viem<br>
+▸ <b>ai</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OpenAI / Claude / Gemini / Groq / Vercel AI SDK / voice
+</samp>
 
-<sub>execution > ideas. ship it fr.</sub>
+<br>
+
+<img src="https://skillicons.dev/icons?i=ts,rust,solidity,python,go,react,nextjs,tailwind,nodejs,postgres,supabase,docker&theme=dark" height="32" />
+
+<sub>— execution > ideas. ship it fr.</sub>
