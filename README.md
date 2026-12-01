@@ -1,42 +1,32 @@
-<div align="center">
+## anurag dubey
 
-### ~ anurag
+`20 · mumbai · full-stack + web3 · stellar ambassador india`
 
-<sup><i>full-stack dev • web3 • ai agents</i></sup>
+[portfolio](https://www.anuragdubey.space) · [x](https://x.com/anuraggdubeyy) · [linkedin](https://in.linkedin.com/in/anurag-dubey-407435349) · [mail](mailto:dubeyanurag3925@gmail.com)
 
-</div>
+> currently cooking **[TapPay](https://tapxpay.vercel.app)**: tap phones, money moves.
 
-<samp>
-~ <a href="https://www.anuragdubey.space">anuragdubey.space</a>
-<br>
-~ <a href="https://x.com/anuraggdubeyy">x.com/anuraggdubeyy</a> / <a href="https://in.linkedin.com/in/anurag-dubey-407435349">linkedin</a> / <a href="mailto:dubeyanurag3925@gmail.com">email</a>
-</samp>
+#### `// shipped`
 
-<br>
+**[TapPay](https://tapxpay.vercel.app)** → contactless crypto payments over NFC or @username, settles on-chain in ~1s. live on monad mainnet<br>
+**[Verity](https://verity-xi-three.vercel.app)** → merge gate for AI finance agents. deterministic controls before anything hits the ledger<br>
+**[NovaDex](https://novaxdex.vercel.app)** → decentralized exchange on stellar, soroban contracts in rust
 
-20 y/o from mumbai, stellar ambassador india. shipping web2 + web3 stuff people actually use, no cap. currently cooking [TapPay](https://tapxpay.vercel.app).
+#### `// wins`
 
-### `work`
+🥈 **top 2 / 5K+ devs** in stellar developers program<br>
+💰 **₹70K+ earned** building in the stellar builders program<br>
+🏆 **hackathon winner** at syndicate by maximor<br>
+🚀 **top 20** at GDG mumbai hackathon
 
-- [TapPay](https://tapxpay.vercel.app) · tap two phones over NFC or send to an @username and it settles on-chain in ~1s. no seed phrases, keys never leave your phone
-- [Verity](https://verity-xi-three.vercel.app) · merge gate for AI finance agents. isolated cases, deterministic controls, structured repair before anything hits the ledger
-- [NovaDex](https://novaxdex.vercel.app) · decentralized exchange built on stellar
+#### `// stack`
 
-### `wins`
+| | |
+|---|---|
+| **lang** | TypeScript · Rust · Solidity · Python · Go · Kotlin · Swift |
+| **web** | React · Next.js · React Native · TanStack · Tailwind · shadcn/ui · GSAP |
+| **backend** | Node.js · Express · FastAPI · Postgres · Supabase · Neon · Drizzle · Docker |
+| **chain** | Stellar Soroban · Solana Anchor · MagicBlock · NEAR · Hardhat · Foundry · viem |
+| **ai** | OpenAI · Claude · Gemini · Groq · Vercel AI SDK · voice / TTS |
 
-- **Top 2 / 5K+ devs** · Stellar Developers Program
-- **₹70K+ earned** · Stellar builders program
-- **1x hackathon winner** · Syndicate by Maximor
-- **Top 20** · GDG Mumbai Hackathon
-
-### `stack`
-
-<samp>
-TypeScript / React / Next.js / React Native<br>
-Node.js / Tailwind / MongoDB / Supabase<br>
-Stellar / Solidity / Rust / Gemini
-</samp>
-
-<br>
-
-<samp>execution > ideas. ship it fr.</samp>
+<sub>execution > ideas. ship it fr.</sub>
