@@ -17,7 +17,7 @@
 ✦ **top 2 / 5K+ devs** in stellar developers program<br>
 ✦ **₹70K+ earned** building in the stellar builders program<br>
 ✦ **hackathon winner** at syndicate by maximor<br>
-✦ **top 20** at GDG mumbai hackathon
+✦ **top 20 / 300+ teams** at GDG mumbai hackathon
 
 #### `// stack`
 
